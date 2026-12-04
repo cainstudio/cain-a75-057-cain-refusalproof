@@ -1,0 +1,21 @@
+{
+  "artifacts": {
+    "findings.json": {
+      "bytes": 17696,
+      "sha256": "97725de40c8bcef077a1d8f14c81ec615ea99f863d7f29665cd0dcf2d8b66c8c"
+    },
+    "report.md": {
+      "bytes": 2429,
+      "sha256": "2106c8a3a4787123eadc5c82c14e404522c48daaa38b80c46df34c32a76b34f9"
+    }
+  },
+  "created_at": "2026-12-04T11:25:33Z",
+  "engine": "commerce_refusal",
+  "engine_module": "cain_a75_engines/commercerefusal/engine.py",
+  "name": "Commerce Refusal Review",
+  "note": "SHA-256 integrity record only. Not a signature, not an attestation, not a certification. For a signed record use KEYSTONE or the CAIN-42 evidence paths.",
+  "schema": "cain42.agentic75.delivery.v1",
+  "signed": false,
+  "sku": "CAIN-A75-057",
+  "status": "DELIVERABLE"
+}
